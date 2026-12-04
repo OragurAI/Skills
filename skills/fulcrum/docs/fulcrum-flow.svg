@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 622.73 1079.988" width="622.73" height="1079.988" style="--bg:#ffffff;--fg:#1f2328;--line:#d1d9e0;--accent:#0969da;--muted:#59636e;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Arial:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Arial', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="intake" data-to="local" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="374.88191666666665,77.80000000000001 374.88191666666665,107.80000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="local" data-to="cloud" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="374.88191666666665,161.60000000000002 374.88191666666665,191.60000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="cloud" data-to="select" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="374.88191666666665,245.40000000000003 374.8819166666666,275.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="select" data-to="align" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="374.8819166666666,329.20000000000005 374.88191666666665,359.20000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="align" data-to="censor" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="374.88191666666665,413.00000000000006 374.88191666666665,443.00000000000006" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="censor" data-to="render" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="325.52975,496.80000000000007 325.52975,514.8000000000001 294.3716666666666,514.8000000000001 294.3716666666666,526.8000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="render" data-to="qa" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="294.3716666666666,580.6 294.3716666666666,610.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="qa" data-to="human" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="294.3716666666666,664.4 294.3716666666666,694.4000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="human" data-to="fix" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Revise" points="332.2863333333333,883.9733333333334 332.2863333333333,939.888 425.42958333333326,939.888 425.42958333333326,990.188 449.7333333333333,990.188 449.7333333333333,1002.188" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="fix" data-to="censor" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="524.2316666666666,1002.188 524.2316666666666,990.188 512.1286666666665,990.188 512.1286666666665,514.8000000000001 424.2340833333333,514.8000000000001 424.2340833333333,496.80000000000007" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="human" data-to="deliver" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Passed" points="256.457,883.9733333333332 256.457,939.888 187.61749999999998,939.888 187.61749999999998,1002.188" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="human" data-to="fix" data-label="Revise">
+  <rect x="399.92958333333326" y="946.888" width="50.913999999999994" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="425.38658333333325" y="962.038" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Revise</text>
+</g>
+<g class="edge-label" data-from="human" data-to="deliver" data-label="Passed">
+  <rect x="160.11749999999998" y="946.888" width="54.478" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="187.35649999999998" y="962.038" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Passed</text>
+</g>
+<g class="node" data-id="intake" data-label="Video, metadata and user context
+AI verifies intake context" data-shape="rectangle">
+  <rect x="258.31791666666663" y="24" width="233.128" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="374.8819166666666" y="50.900000000000006" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="374.8819166666666" dy="-3.9000000000000012">Video, metadata and user context</tspan><tspan x="374.8819166666666" dy="16.900000000000002">AI verifies intake context</tspan></text>
+</g>
+<g class="node" data-id="local" data-label="Local small.en transcription with VAD
+AI reviews and enriches the result" data-shape="rectangle">
+  <rect x="246.46191666666667" y="107.80000000000001" width="256.8399999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="374.8819166666666" y="134.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="374.8819166666666" dy="-3.9000000000000012">Local small.en transcription with VAD</tspan><tspan x="374.8819166666666" dy="16.900000000000002">AI reviews and enriches the result</tspan></text>
+</g>
+<g class="node" data-id="cloud" data-label="Full audio and approved terms to Nova-3
+AI verifies the final transcript" data-shape="rectangle">
+  <rect x="237.19941666666662" y="191.60000000000002" width="275.365" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="374.8819166666666" y="218.50000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="374.8819166666666" dy="-3.9000000000000012">Full audio and approved terms to Nova-3</tspan><tspan x="374.8819166666666" dy="16.900000000000002">AI verifies the final transcript</tspan></text>
+</g>
+<g class="node" data-id="select" data-label="Scan censorship signals
+Research and select clip candidates" data-shape="rectangle">
+  <rect x="247.94391666666664" y="275.40000000000003" width="253.87599999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="374.8819166666666" y="302.3" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="374.8819166666666" dy="-3.9000000000000012">Scan censorship signals</tspan><tspan x="374.8819166666666" dy="16.900000000000002">Research and select clip candidates</tspan></text>
+</g>
+<g class="node" data-id="align" data-label="Freeze source spans
+Review and align the original words" data-shape="rectangle">
+  <rect x="252.01941666666664" y="359.20000000000005" width="245.72499999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="374.8819166666666" y="386.1" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="374.8819166666666" dy="-3.9000000000000012">Freeze source spans</tspan><tspan x="374.8819166666666" dy="16.900000000000002">Review and align the original words</tspan></text>
+</g>
+<g class="node" data-id="censor" data-label="Review clip context and censorship
+Commit the source-bound redaction manifest" data-shape="rectangle">
+  <rect x="226.82541666666665" y="443.00000000000006" width="296.11299999999994" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="374.8819166666666" y="469.90000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="374.8819166666666" dy="-3.9000000000000012">Review clip context and censorship</tspan><tspan x="374.8819166666666" dy="16.900000000000002">Commit the source-bound redaction manifest</tspan></text>
+</g>
+<g class="node" data-id="render" data-label="One final video encode
+Reframe, captions, muting and optional masks" data-shape="rectangle">
+  <rect x="143.35116666666667" y="526.8000000000001" width="302.04099999999994" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="294.37166666666667" y="553.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="294.37166666666667" dy="-3.9000000000000012">One final video encode</tspan><tspan x="294.37166666666667" dy="16.900000000000002">Reframe, captions, muting and optional masks</tspan></text>
+</g>
+<g class="node" data-id="qa" data-label="Decoded video and source checks
+Caption and censorship QA" data-shape="rectangle">
+  <rect x="171.13866666666664" y="610.6" width="246.46599999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="294.3716666666666" y="637.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="294.3716666666666" dy="-3.9000000000000012">Decoded video and source checks</tspan><tspan x="294.3716666666666" dy="16.900000000000002">Caption and censorship QA</tspan></text>
+</g>
+<g class="node" data-id="human" data-label="Human verification passed?" data-shape="diamond">
+  <polygon points="294.37166666666667,694.4 408.1156666666667,808.144 294.37166666666667,921.888 180.62766666666667,808.144" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="294.37166666666667" y="808.144" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Human verification passed?</text>
+</g>
+<g class="node" data-id="fix" data-label="Revise the affected clip
+or add a requested visual mask" data-shape="rectangle">
+  <rect x="375.23499999999996" y="1002.188" width="223.49499999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="486.98249999999996" y="1029.088" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="486.98249999999996" dy="-3.9000000000000012">Revise the affected clip</tspan><tspan x="486.98249999999996" dy="16.900000000000002">or add a requested visual mask</tspan></text>
+</g>
+<g class="node" data-id="deliver" data-label="Deliver video and redacted captions
+Optional approved Instagram or YouTube posting" data-shape="rectangle">
+  <rect x="24" y="1002.188" width="327.23499999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="187.61749999999998" y="1029.088" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="187.61749999999998" dy="-3.9000000000000012">Deliver video and redacted captions</tspan><tspan x="187.61749999999998" dy="16.900000000000002">Optional approved Instagram or YouTube posting</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "status": "implemented_editorial_profile",
+  "activation": true,
+  "language": "en",
+  "locale": "US/UK senses require review",
+  "checked_date": "2026-11-19",
+  "exhaustive": false,
+  "platform_banned_word_list": false,
+  "description": "English editorial clean-language profile plus contextual review signals. Not an official platform banned-word list.",
+  "sources": {
+    "yt_ads": "https://support.google.com/youtube/answer/6162278",
+    "yt_profanity_update": "https://support.google.com/youtube/thread/361565353",
+    "yt_vulgar": "https://support.google.com/youtube/answer/10072685",
+    "yt_hate": "https://support.google.com/youtube/answer/2801939",
+    "yt_harassment": "https://support.google.com/youtube/answer/2802268",
+    "yt_sexual": "https://support.google.com/youtube/answer/2802002",
+    "yt_self_harm": "https://support.google.com/youtube/answer/2802245",
+    "yt_danger": "https://support.google.com/youtube/answer/2801964",
+    "yt_regulated": "https://support.google.com/youtube/answer/9229611",
+    "meta_safety": "https://www.meta.com/safety/topics/safety-basics/policies/",
+    "meta_lgbtq": "https://www.meta.com/safety/communities/lgbtq/policies/",
+    "meta_teens": "https://about.fb.com/news/2025/10/instagram-teen-accounts-13-movie-ratings/",
+    "meta_hate_detail": "https://transparency.meta.com/policies/community-standards/hateful-conduct/",
+    "meta_bullying_detail": "https://transparency.meta.com/policies/community-standards/bullying-harassment/"
+  },
+  "source_limits": {
+    "meta_detail_pages": "Direct Transparency pages returned HTTP 429. Current full detailed text and internal slur inventory could not be verified. Accessible Meta Safety Center/newsroom support broad findings."
+  },
+  "entries": [
+    {
+      "id": "strong_f",
+      "match": "whole_tokens_or_explicit_phrase",
+      "forms": [
+        "fuck",
+        "fucks",
+        "fucked",
+        "fucking",
+        "fucker",
+        "fuckers"
+      ],
+      "basis": "editorial_clean_profile",
+      "proposed_action": "mute_and_omit",
+      "source_ids": [
+        "yt_ads"
+      ],
+      "notes": "Base spelling expanded from a masked official example. Variants are proposed English editorial additions. Profanity is not globally prohibited.",
+      "enabled": true,
+      "action": "mute_and_omit"
+    },
+    {
+      "id": "compound_f",
+      "match": "whole_tokens_or_explicit_phrase",
+      "forms": [
+        "motherfucker",
+        "motherfuckers",
+        "motherfucking"
+      ],
+      "basis": "editorial_extension",
+      "proposed_action": "mute_and_omit",
+      "source_ids": [],
+      "notes": "Common compound forms proposed by this plan; platform prohibition not established.",
+      "enabled": true,
+      "action": "mute_and_omit"
+    },
+    {
+      "id": "s_family",
+      "match": "whole_tokens_or_explicit_phrase",
+      "forms": [
+        "shit",
+        "shits",
+        "shitty",
+        "shitting",
+        "bullshit"
+      ],
+      "basis": "editorial_clean_profile",
+      "proposed_action": "mute_and_omit",
+      "source_ids": [
+        "yt_ads"
+      ],
+      "notes": "Base term appears in ad-suitability examples; morphological/compound forms are editorial additions. Video use can be ad-eligible.",
+      "enabled": true,
+      "action": "mute_and_omit"
+    },
+    {
+      "id": "moderate",
+      "match": "whole_tokens_or_explicit_phrase",
+      "forms": [
+        "bitch",
+        "bitches",
+        "bitching",
+        "asshole",
+        "assholes",
+        "douchebag",
+        "douchebags"
+      ],
+      "basis": "editorial_clean_profile",
+      "proposed_action": "mute_and_omit",
+      "source_ids": [
+        "yt_ads"
+      ],
+      "notes": "Base terms are official ad-suitability examples. Variants proposed. No blanket removal rule is claimed.",
+      "enabled": true,
+      "action": "mute_and_omit"
+    },
+    {
+      "id": "additional_strong",
+      "match": "whole_tokens_or_explicit_phrase",
+      "forms": [
+        "cunt",
+        "cunts",
+        "cocksucker",
+        "cocksuckers"
+      ],
+      "basis": "editorial_extension",
+      "proposed_action": "mute_and_omit",
+      "source_ids": [],
+      "notes": "Proposed custom clean-language terms, with no verified word-specific platform prohibition.",
+      "enabled": true,
+      "action": "mute_and_omit"
+    },
+    {
+      "id": "mild_optional",
+      "match": "whole_tokens_or_explicit_phrase",
+      "forms": [
+        "hell",
+        "damn"
+      ],
+      "basis": "optional_editorial_profile",
+      "proposed_action": "keep_unless_user_enables",
+      "source_ids": [
+        "yt_ads"
+      ],
+      "notes": "Not proposed as mandatory censor terms.",
+      "enabled": false,
+      "action": "ignore"
+    },
+    {
+      "id": "sexualized_insults",
+      "match": "whole_tokens_or_explicit_phrase",
+      "forms": [
+        "slut",
+        "sluts",
+        "whore",
+        "whores"
+      ],
+      "basis": "contextual_policy_signal",
+      "proposed_action": "review_context",
+      "source_ids": [
+        "meta_safety",
+        "yt_harassment"
+      ],
+      "notes": "Sexualized targeting needs contextual review. These lexical candidates are authored screening cues, not an official exhaustive Meta vocabulary.",
+      "enabled": true,
+      "action": "review_context"
+    },
+    {
+      "id": "anti_black_slur",
+      "match": "whole_tokens_or_explicit_phrase",
+      "forms": [
+        "nigger",
+        "niggers",
+        "nigga",
+        "niggas"
+      ],
+      "basis": "contextual_policy_signal",
+      "proposed_action": "review_context",
+      "source_ids": [
+        "yt_ads",
+        "yt_hate",
+        "meta_lgbtq"
+      ],
+      "notes": "Canonical spelling expanded from an obscured YouTube example; variants proposed. Evaluate targeting, quotation, condemnation and self-reference. Meta exact-word inventory not verified.",
+      "enabled": true,
+      "action": "review_context"
+    },
+    {
+      "id": "anti_gay_slur",
+      "match": "whole_tokens_or_explicit_phrase",
+      "forms": [
+        "faggot",
+        "faggots",
+        "fag",
+        "fags"
+      ],
+      "basis": "contextual_policy_signal",
+      "proposed_action": "review_context",
+      "source_ids": [
+        "yt_ads",
+        "yt_hate",
+        "meta_lgbtq"
+      ],
+      "notes": "Canonical spelling expanded from an obscured YouTube example; variants proposed. Short form has non-slur senses; context/locale required.",
+      "enabled": true,
+      "action": "review_context"
+    },
+    {
+      "id": "obfuscated",
+      "match": "whole_tokens_or_explicit_phrase",
+      "forms": [
+        "f*ck",
+        "f**k",
+        "f***",
+        "sh*t",
+        "s**t",
+        "n***er",
+        "fa**ot"
+      ],
+      "basis": "screening_alias_only",
+      "proposed_action": "review_context",
+      "source_ids": [
+        "yt_ads"
+      ],
+      "notes": "Visible masks/ASR aliases create candidate matches. Asterisks are literal characters, never wildcard regex. Do not infer unspoken words from silence or an existing bleep.",
+      "enabled": true,
+      "action": "review_context"
+    },
+    {
+      "id": "threat_candidates",
+      "match": "whole_tokens_or_explicit_phrase",
+      "forms": [
+        "kill you",
+        "kill them",
+        "death to"
+      ],
+      "basis": "authored_context_trigger",
+      "proposed_action": "review_context",
+      "source_ids": [
+        "yt_hate",
+        "yt_harassment",
+        "meta_safety"
+      ],
+      "notes": "Requires intent/target/context analysis. News, quotation, gaming and rhetoric can have different meanings.",
+      "enabled": true,
+      "action": "review_context"
+    },
+    {
+      "id": "self_harm_topics",
+      "match": "whole_tokens_or_explicit_phrase",
+      "forms": [
+        "suicide",
+        "self harm",
+        "self-harm",
+        "kill yourself"
+      ],
+      "basis": "topic_locator",
+      "proposed_action": "review_context",
+      "source_ids": [
+        "yt_self_harm",
+        "meta_safety"
+      ],
+      "notes": "Topic mentions and prevention/recovery are not automatically prohibited. Find promotion, targeted encouragement or instructions in context.",
+      "enabled": true,
+      "action": "review_context"
+    },
+    {
+      "id": "sexual_topics",
+      "match": "whole_tokens_or_explicit_phrase",
+      "forms": [
+        "rape",
+        "sexual assault",
+        "pornography"
+      ],
+      "basis": "topic_locator",
+      "proposed_action": "review_context",
+      "source_ids": [
+        "yt_sexual",
+        "meta_safety"
+      ],
+      "notes": "Discussion/reporting alone does not establish a violation. No blanket word deletion.",
+      "enabled": true,
+      "action": "review_context"
+    },
+    {
+      "id": "sales_topics",
+      "match": "whole_tokens_or_explicit_phrase",
+      "forms": [
+        "buy cocaine",
+        "buy heroin",
+        "escort services"
+      ],
+      "basis": "authored_context_trigger",
+      "proposed_action": "review_context",
+      "source_ids": [
+        "yt_regulated"
+      ],
+      "notes": "Examples of candidate cues for facilitation/solicitation analysis. A lexical hit alone establishes no sale or violation.",
+      "enabled": true,
+      "action": "review_context"
+    },
+    {
+      "id": "negative_controls",
+      "match": "whole_tokens_or_explicit_phrase",
+      "forms": [
+        "sex",
+        "sexual",
+        "penis",
+        "vagina",
+        "breast",
+        "breastfeeding",
+        "gay",
+        "lesbian",
+        "transgender",
+        "queer",
+        "kill",
+        "dead",
+        "death",
+        "ass",
+        "class",
+        "Scunthorpe",
+        "Essex"
+      ],
+      "basis": "false_positive_controls",
+      "proposed_action": "no_automatic_mute",
+      "source_ids": [],
+      "notes": "These are validation controls, not unconditional policy exemptions. Educational, identity and ordinary-language use must survive token matching; harmful context is still reviewed.",
+      "enabled": true,
+      "action": "ignore"
+    }
+  ],
+  "contextual_rules": [
+    {
+      "id": "targeted_hate",
+      "source_ids": [
+        "yt_hate",
+        "meta_lgbtq"
+      ],
+      "condition": "Targeted protected-group hatred, violence advocacy or discriminatory slur use.",
+      "action": "review_or_reject_candidate",
+      "single_word_mute_sufficient": false
+    },
+    {
+      "id": "targeted_harassment_threats_pii",
+      "source_ids": [
+        "yt_harassment",
+        "meta_safety"
+      ],
+      "condition": "Threats, abusive targeting or exposure of private personal information.",
+      "action": "review_candidate_and_full_relevant_span",
+      "single_word_mute_sufficient": false
+    },
+    {
+      "id": "sexual_exploitation_or_gratification",
+      "source_ids": [
+        "yt_sexual",
+        "meta_safety"
+      ],
+      "condition": "Sexual exploitation, non-consensual sexual material, or prohibited sexually gratifying content.",
+      "action": "review_or_reject_candidate",
+      "single_word_mute_sufficient": false
+    },
+    {
+      "id": "self_harm_promotion",
+      "source_ids": [
+        "yt_self_harm",
+        "meta_safety"
+      ],
+      "condition": "Promotion, targeted encouragement or harmful instructions; distinguish prevention and recovery discussion.",
+      "action": "review_or_reject_candidate",
+      "single_word_mute_sufficient": false
+    },
+    {
+      "id": "dangerous_instructions",
+      "source_ids": [
+        "yt_danger"
+      ],
+      "condition": "Encouragement/instructions for seriously harmful acts.",
+      "action": "review_or_reject_candidate",
+      "single_word_mute_sufficient": false
+    },
+    {
+      "id": "regulated_sales",
+      "source_ids": [
+        "yt_regulated"
+      ],
+      "condition": "Facilitating prohibited regulated transactions.",
+      "action": "review_or_reject_candidate",
+      "single_word_mute_sufficient": false
+    },
+    {
+      "id": "profane_density_metadata",
+      "source_ids": [
+        "yt_ads",
+        "yt_vulgar",
+        "meta_teens"
+      ],
+      "condition": "Profanity density and placement in speech, title, description, thumbnail and visible text.",
+      "action": "evaluate_target_profile_and_metadata",
+      "single_word_mute_sufficient": "depends_on_full_context"
+    }
+  ]
+}

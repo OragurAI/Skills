@@ -1,0 +1,4 @@
+cryptography>=46,<47
+google-auth>=2,<3
+google-auth-oauthlib>=1,<2
+tzdata>=2025

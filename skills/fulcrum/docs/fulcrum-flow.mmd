@@ -1,0 +1,15 @@
+flowchart TB
+    intake["Video, metadata and user context<br/>AI verifies intake context"]
+    local["Local small.en transcription with VAD<br/>AI reviews and enriches the result"]
+    cloud["Full audio and approved terms to Nova-3<br/>AI verifies the final transcript"]
+    select["Scan censorship signals<br/>Research and select clip candidates"]
+    align["Freeze source spans<br/>Review and align the original words"]
+    censor["Review clip context and censorship<br/>Commit the source-bound redaction manifest"]
+    render["One final video encode<br/>Reframe, captions, muting and optional masks"]
+    qa["Decoded video and source checks<br/>Caption and censorship QA"]
+    human{"Human verification passed?"}
+    fix["Revise the affected clip<br/>or add a requested visual mask"]
+    deliver["Deliver video and redacted captions<br/>Optional approved Instagram or YouTube posting"]
+    intake --> local --> cloud --> select --> align --> censor --> render --> qa --> human
+    human -->|Revise| fix --> censor
+    human -->|Passed| deliver

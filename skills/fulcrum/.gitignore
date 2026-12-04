@@ -1,0 +1,8 @@
+# Local runtime state, generated media and credentials
+.local/
+work/
+shorts/
+__pycache__/
+*.pyc
+.env
+.env.*

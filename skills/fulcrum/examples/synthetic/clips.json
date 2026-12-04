@@ -1,0 +1,9 @@
+{
+  "video": "source.mp4",
+  "style": {"hook": false},
+  "clips": [
+    {"id": "01", "start": 0.5, "end": 9.5, "reframe": "center"},
+    {"id": "02", "start": 0.5, "end": 9.5, "reframe": "fit"},
+    {"id": "03", "start": 1.0, "end": 9.0, "reframe": "fit", "exact_range": true}
+  ]
+}
